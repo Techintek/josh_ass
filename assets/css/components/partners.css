@@ -1,0 +1,214 @@
+.partners-section {
+    padding: 120px 0;
+    background-color: var(--white);
+}
+
+.partners-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    max-width: 1200px;
+    margin: 0 auto 60px auto;
+    border: 1px solid #E6E6E6;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.partner-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    border-right: 1px solid #E6E6E6;
+    border-bottom: 1px solid #E6E6E6;
+    background: var(--white);
+    transition: var(--transition-smooth);
+    min-height: 150px;
+}
+
+.partner-card:nth-child(4n) {
+    border-right: none;
+}
+
+.partner-card:nth-child(n+5) {
+    border-bottom: none;
+}
+
+.partner-card:hover {
+    background: #F8F9FA;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+}
+
+.client-label {
+    font-family: var(--font-family-primary);
+    font-weight: var(--font-weight-normal);
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--text-light);
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.partner-logo {
+    max-width: 120px;
+    max-height: 60px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: grayscale(0%);
+    transition: var(--transition-smooth);
+}
+
+.partner-card:hover .partner-logo {
+    filter: grayscale(0%) brightness(1.1);
+    transform: scale(1.05);
+}
+
+.partners-cta {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.partners-cta-button {
+    background: var(--primary-blue);
+    color: var(--white);
+    font-family: var(--font-family-primary);
+    font-weight: var(--font-weight-bold);
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    padding: 19px 36px;
+    border-radius: var(--border-radius-button);
+    transition: var(--transition-smooth);
+    min-width: 236px;
+    border: 2px solid var(--primary-blue);
+    cursor: pointer;
+}
+
+.partners-cta-button:hover {
+    background: transparent;
+    color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(74, 144, 226, 0.3);
+}
+
+.partners-cta-button:active {
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .partners-grid {
+        margin: 0 20px 60px 20px;
+    }
+    
+    .partner-card {
+        padding: 35px 15px;
+        min-height: 130px;
+    }
+    
+    .partner-logo {
+        max-width: 100px;
+        max-height: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .partners-section {
+        padding: 80px 0;
+    }
+    
+    .partners-grid {
+        grid-template-columns: repeat(2, 1fr);
+        margin: 0 15px 50px 15px;
+    }
+    
+    .partner-card:nth-child(2n) {
+        border-right: none;
+    }
+    
+    .partner-card:nth-child(4n) {
+        border-right: 1px solid #E6E6E6;
+    }
+    
+    .partner-card:nth-child(n+7) {
+        border-bottom: none;
+    }
+    
+    .partner-card {
+        padding: 30px 15px;
+        min-height: 120px;
+    }
+    
+    .partners-header {
+        margin-bottom: 60px;
+    }
+    
+    .section-title {
+        font-size: 42px;
+        line-height: 50px;
+    }
+    
+    .section-subtitle {
+        font-size: 18px;
+        line-height: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .partners-section {
+        padding: 60px 0;
+    }
+    
+    .partners-grid {
+        grid-template-columns: 1fr;
+        margin: 0 10px 40px 10px;
+    }
+    
+    .partner-card:nth-child(n) {
+        border-right: none;
+    }
+    
+    .partner-card:last-child {
+        border-bottom: none;
+    }
+    
+    .partner-card {
+        padding: 25px 15px;
+        min-height: 100px;
+    }
+    
+    .partner-logo {
+        max-width: 80px;
+        max-height: 40px;
+    }
+    
+    .partners-header {
+        margin-bottom: 40px;
+    }
+    
+    .section-title {
+        font-size: 36px;
+        line-height: 42px;
+    }
+    
+    .section-subtitle {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    
+    .partners-cta-button {
+        min-width: 200px;
+        font-size: 14px;
+        padding: 16px 32px;
+    }
+}

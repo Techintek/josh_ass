@@ -1,0 +1,36 @@
+:root {
+    /* Colors */
+    --primary-blue: #4A90E2;
+    --white: #FFFFFF;
+    --black: #000000;
+    --text-dark: #252B42;    /* Changed back to dark for visibility */
+    --text-light: #737373;   /* Changed back to grey for visibility */
+    --hero-text-light: #ffffff;  /* White text for hero section */
+    --hero-text-dark: #ffffff;   /* White text for hero section */
+    --background-overlay: rgba(0, 0, 0, 0.5); /* Dark overlay for hero */
+    
+    /* Typography */
+    --font-family-primary: 'Open Sans', sans-serif;
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    
+    /* Font Sizes */
+    --font-size-nav: 16px;
+    --font-size-hero-title: 74px;
+    --font-size-hero-subtitle: 20px;
+    --font-size-button: 16px;
+    
+    /* Spacing */
+    --container-max-width: 1440px;
+    --container-padding: 120px;
+    --nav-height: 80px;
+    
+    /* Border Radius */
+    --border-radius-button: 35px;
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s ease;
+}
+
